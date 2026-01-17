@@ -1,0 +1,8 @@
+{
+  "name": "LimpJá",
+  "description": "Uma plataforma comunitária conectando diaristas profissionais a clientes para serviços de limpeza residencial com confiança e praticidade.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
